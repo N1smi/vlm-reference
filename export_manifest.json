@@ -1,0 +1,42 @@
+{
+  "export_host": {
+    "os": "Linux-7.0.0-42-generic-x86_64-with-glibc2.39",
+    "arch": "x86_64",
+    "python_version": "3.12.3"
+  },
+  "execution_device": {
+    "os": "Android",
+    "arch": "aarch64",
+    "abi": "arm64-v8a",
+    "ram_gb": 12
+  },
+  "runtime_and_tools_versions": {
+    "openvino": "2026.4.1-22982-e213a147257-releases/2026/4",
+    "openvino_genai": "2026.1.0.0-640-g96503d40",
+    "openvino_tokenizers": "2026.4.1.0-738-9bfda529607",
+    "optimum_intel": "2.2.0",
+    "transformers": "4.57.6"
+  },
+  "models": {
+    "Qwen/Qwen3-VL-2B-Instruct": {
+      "model_type": "qwen3_vl",
+      "commit_sha": "89644892e4d85e24eaac8bacfd4f463576704203",
+      "export_settings": {
+        "weight_format": "int4",
+        "group_size": 128,
+        "sym": true,
+        "ratio": 1.0
+      }
+    },
+    "OpenGVLab/InternVL3-1B": {
+      "model_type": "internvl_chat",
+      "commit_sha": "4415a3b810e636d11dfa86b0e9ba40bb00535aa8",
+      "export_settings": {
+        "weight_format": "int4",
+        "group_size": 128,
+        "sym": true,
+        "ratio": 1.0
+      }
+    }
+  }
+}

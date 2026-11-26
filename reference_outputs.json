@@ -1,0 +1,134 @@
+{
+  "reference_runs": [
+    {
+      "model": "OpenGVLab/InternVL3-1B",
+      "image_id": "fixture_objects",
+      "prompt": "What objects are present in this image?",
+      "effective_parameters": {
+        "max_new_tokens": 32,
+        "do_sample": false,
+        "strategy": "greedy"
+      },
+      "response": "The image contains two main objects: a pen and a pair of glasses. The pen is placed on an open notebook, and the glasses are positioned in the background",
+      "token_ids": [
+        785,
+        2168,
+        5610,
+        1378,
+        1887,
+        6171,
+        25,
+        264,
+        5750,
+        323,
+        264,
+        6716,
+        315,
+        28147,
+        13,
+        576,
+        5750,
+        374,
+        9099,
+        389,
+        458,
+        1787,
+        37166,
+        11,
+        323,
+        279,
+        28147,
+        525,
+        34228,
+        304,
+        279,
+        4004
+      ]
+    },
+    {
+      "model": "OpenGVLab/InternVL3-1B",
+      "image_id": "fixture_text",
+      "prompt": "What text is shown in this image?",
+      "effective_parameters": {
+        "max_new_tokens": 32,
+        "do_sample": false,
+        "strategy": "greedy"
+      },
+      "response": "The text shown in this image is \"Kotlin JNI.\"",
+      "token_ids": [
+        785,
+        1467,
+        6839,
+        304,
+        419,
+        2168,
+        374,
+        330,
+        42,
+        15345,
+        70829,
+        1189
+      ]
+    },
+    {
+      "model": "Qwen/Qwen3-VL-2B-Instruct",
+      "image_id": "fixture_objects",
+      "prompt": "What objects are present in this image?",
+      "effective_parameters": {
+        "max_new_tokens": 32,
+        "do_sample": false,
+        "strategy": "greedy"
+      },
+      "response": "Based on the image provided, here are the objects present:\n\n- A notebook with a black cover, open on a wooden surface, with the word \"Notes\"",
+      "token_ids": [
+        28715,
+        389,
+        279,
+        2168,
+        3897,
+        11,
+        1588,
+        525,
+        279,
+        6171,
+        3042,
+        1447,
+        12,
+        362,
+        37166,
+        448,
+        264,
+        3691,
+        3421,
+        11,
+        1787,
+        389,
+        264,
+        22360,
+        7329,
+        11,
+        448,
+        279,
+        3409,
+        330,
+        21667,
+        1
+      ]
+    },
+    {
+      "model": "Qwen/Qwen3-VL-2B-Instruct",
+      "image_id": "fixture_text",
+      "prompt": "What text is shown in this image?",
+      "effective_parameters": {
+        "max_new_tokens": 32,
+        "do_sample": false,
+        "strategy": "greedy"
+      },
+      "response": " Kotlin JNI",
+      "token_ids": [
+        92854,
+        70829
+      ]
+    }
+  ]
+}

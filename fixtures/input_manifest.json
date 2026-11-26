@@ -1,0 +1,44 @@
+{
+  "inputs": [
+    {
+      "image_id": "fixture_objects",
+      "source_png": "fixture_objects.png",
+      "png_sha256": "5bde998f922a1bac36e9b7095361521f91bbd6f1f0a856978b8b4d5758af8196",
+      "raw_file": "fixture_objects.raw",
+      "raw_sha256": "eb24888a8fbb88f8a6e8091c16b8ba90eba33de44debddedf6506daad2efa701",
+      "dtype": "uint8",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "channel_order": "RGB",
+      "strides": [
+        1536,
+        3,
+        1
+      ],
+      "byte_length": 786432
+    },
+    {
+      "image_id": "fixture_text",
+      "source_png": "fixture_text.png",
+      "png_sha256": "c329b1fb2d925eabb19ad079210e320fee9e2b700a2cbfe10638f972714ef7cf",
+      "raw_file": "fixture_text.raw",
+      "raw_sha256": "8951616179ae3911cf6d7511ecb423d040308e5072f3ac4d235d9e9ca69b9349",
+      "dtype": "uint8",
+      "shape": [
+        256,
+        512,
+        3
+      ],
+      "channel_order": "RGB",
+      "strides": [
+        1536,
+        3,
+        1
+      ],
+      "byte_length": 393216
+    }
+  ]
+}
